@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.wattlas/wattlas",
+  "title": "Wattlas — US Data Center Intelligence",
+  "description": "US data center projects, local moratoriums, power markets, and cited government filings.",
+  "version": "2.0.0",
+  "websiteUrl": "https://wattlas.io",
+  "repository": {
+    "url": "https://github.com/WattlasIO/wattlas-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.wattlas.io/mcp"
+    }
+  ]
+}
