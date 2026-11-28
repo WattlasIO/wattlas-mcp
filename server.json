@@ -3,8 +3,20 @@
   "name": "io.wattlas/wattlas",
   "title": "Wattlas — US Data Center Intelligence",
   "description": "US data center projects, local moratoriums, power markets, and cited government filings.",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "websiteUrl": "https://wattlas.io",
+  "icons": [
+    {
+      "src": "https://wattlas.io/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://wattlas.io/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/WattlasIO/wattlas-mcp",
     "source": "github"
