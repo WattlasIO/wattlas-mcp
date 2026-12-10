@@ -6,6 +6,8 @@
 
 <h1 align="center">Wattlas MCP</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-wattlasio-wattlas-mcp-6386bd49/badge.svg)](https://www.tensorblock.co/mcp/servers/github-wattlasio-wattlas-mcp-6386bd49)
+
 <p align="center">
   <strong>US Data Center Intelligence for Claude, ChatGPT, Cursor &amp; AI Agents</strong><br />
   Query 10,500+ US data center campuses, 1,100+ local moratoriums, 34 metro power markets, open jobs, and cited <code>.gov</code> filings directly from your AI assistant.
