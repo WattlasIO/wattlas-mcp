@@ -23,7 +23,7 @@
 
 - **Remote Endpoint:** `https://app.wattlas.io/mcp`
 - **Transport:** Streamable HTTP (`streamable-http`) — no local binary, Docker container, or npm install required
-- **Authentication:** Optional OAuth 2.1 (PKCE S256, CIMD + Dynamic Client Registration). **4 public tools + 3 full sample dossiers work without signing in.**
+- **Authentication:** Optional OAuth 2.1 (PKCE S256, CIMD + Dynamic Client Registration). **5 public tools + 3 full sample dossiers work without signing in.**
 - **Registry ID:** `io.wattlas/wattlas`
 
 > This repository contains the public MCP manifest and setup documentation. The hosted read-only MCP server runs at `https://app.wattlas.io/mcp`.
@@ -87,7 +87,7 @@ Create an API key at [`app.wattlas.io/account`](https://app.wattlas.io/account) 
 
 ---
 
-## Tools (10 Read-Only Tools)
+## Tools (11 Read-Only Tools)
 
 ### Public — No Sign-In Required
 | Tool | What it returns |
@@ -96,17 +96,22 @@ Create an API key at [`app.wattlas.io/account`](https://app.wattlas.io/account) 
 | `check_moratoriums` | Active, pending, extended, and expired county, city, and township data center moratoriums with citations |
 | `get_metro_market` | 34 US metro power-market profiles: pipeline MW, ISO region, industrial power rates, land clearing, moratorium counts |
 | `search_jobs` | Open US data center construction, engineering, and operations roles by state, city, or employer |
+| `search_campuses` | Up to 5 public campus records per search without an account, or 10 with a free account. |
 | `get_campus_dossier` *(samples)* | 3 full unlocked sample dossiers without sign-in: `c_1c0224764f`, `c_5cda962849`, `c_2b4dda183c` |
 
-### Wattlas Account &amp; Pro (`$299/mo` or `$2,400/yr`)
+### [Wattlas Pro](https://wattlas.io/pricing/) (`$299/mo` or `$2,400/yr`)
+
+Wattlas Pro is the paid plan for the US data center tracker at [wattlas.io](https://wattlas.io/). Try the [Stafford Technology Campus sample](https://wattlas.io/sample/#va) without signing in. The county filing names West Substation. The nearby 230 kV line is at Cranes Corner. The filing leaves the campus service voltage open.
+
 | Tool | What it returns |
 |---|---|
-| `search_campuses` | Search 10,500+ campuses across Pipeline, Operating, and Unconfirmed (Free returns public fields; Pro adds deep filters &amp; exact coordinates) |
+| `search_campuses` | Apply Pro filters and retrieve exact coordinates where available. |
 | `get_campus_dossier` | Full modular campus dossiers: `core`, `grid`, `water_energy`, `diesel_epa`, `parcel_site`, `satellite`, `opposition`, `filings`, `jobs` |
 | `list_filings` | Cleared primary-source `.gov` and civic filings with direct official URLs |
 | `search_owners` | Owners, developers, operators, and tenants across their US campus portfolio |
 | `get_campus_opposition` | Local moratoriums, petitions, contested lawsuits, and community signals |
 | `get_site_rankings` | Rank campuses by backup diesel MW, disclosed water use, water stress, earthwork ahead of permit stage, pipeline MW, or grid rates |
+| `screen_county` | Screen US counties for data center siting: ISO region, utilities, power rates, queue MW, hazard scores, employment, and pipeline count |
 
 ---
 
